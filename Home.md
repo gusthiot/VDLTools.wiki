@@ -119,3 +119,7 @@ La table de configuration des contrôles dans le plugin ne contient pas une list
 
 * Objets points (éléments de réseau, vannes, etc.) non connectés à une ligne (conduite)
 * Objets points (éléments de réseau, vannes, etc.) qui se superposent
+
+
+
+ *Daniel Savary @ 2018*
