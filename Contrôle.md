@@ -18,7 +18,7 @@ Voir la démo ci-dessous :
 
 ![Utilisation de l'outil de contrôle](https://github.com/gusthiot/VDLTools/blob/master/gifs/control.gif)
 
-## Configuration des paramètres du plugin de contrôle VDLNetwork
+## Configuration des paramètres du plugin de contrôle
 
 Pour que ce plugin fonctionne, il est impératif de définir une table dans une base de données de type "Postgres".
 Cette table contient la liste des contrôles à effectuer par l'outil, notamment : 
